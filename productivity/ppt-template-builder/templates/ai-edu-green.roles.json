@@ -1,0 +1,229 @@
+{
+ "name": "ai-edu-green",
+ "mode": "placeholder",
+ "slide_size": [
+  12192000,
+  6858000
+ ],
+ "default_font": null,
+ "layouts": {
+  "cover": "표지(일러스트)",
+  "agenda": "목차",
+  "section": "구분(큰 문장)",
+  "content": "본문(스크린샷·설명용)",
+  "closing": "마무리"
+ },
+ "sample_slides": {
+  "cover": 0,
+  "agenda": 1,
+  "section": 2,
+  "content": 5,
+  "closing": 6,
+  "표지(일러스트)": 0,
+  "목차 4개": 1,
+  "구분(큰 문장)": 2,
+  "구분 2(그림 A)": 3,
+  "구분 3(그림 B)": 4,
+  "본문(스크린샷·설명용)": 5,
+  "마무리": 6
+ },
+ "layout_fields": {
+  "표지(기본)": {
+   "kicker": 102,
+   "title": 103,
+   "subtitle": 104,
+   "extra1": 105
+  },
+  "구분(기본)": {
+   "kicker": 102,
+   "title": 103,
+   "subtitle": 104,
+   "extra1": 105
+  },
+  "구분 반전(기본)": {
+   "kicker": 102,
+   "title": 103,
+   "subtitle": 104,
+   "extra1": 105
+  },
+  "제목과 내용": {
+   "kicker": 102,
+   "title": 103,
+   "body": 104
+  },
+  "2단": {
+   "kicker": 102,
+   "title": 103,
+   "body": 104,
+   "body2": 105
+  },
+  "3단": {
+   "kicker": 102,
+   "title": 103,
+   "body": 104,
+   "body2": 105,
+   "body3": 106
+  },
+  "큰 칸과 작은 칸": {
+   "kicker": 102,
+   "title": 103,
+   "body": 104,
+   "body2": 105
+  },
+  "제목만": {
+   "kicker": 102,
+   "title": 103
+  },
+  "큰 문장": {
+   "kicker": 102,
+   "title": 103,
+   "subtitle": 104
+  },
+  "표지(일러스트)": {
+   "title": 0,
+   "subtitle": 1,
+   "extra1": 10
+  },
+  "목차 4개": {
+   "title": 0,
+   "sldNum": 15,
+   "extra1": 10,
+   "extra2": 11,
+   "extra3": 12,
+   "extra4": 13,
+   "extra5": 14,
+   "extra6": 16,
+   "extra7": 17,
+   "extra8": 18,
+   "extra9": 19,
+   "extra10": 20,
+   "extra11": 21,
+   "extra12": 22,
+   "extra13": 23
+  },
+  "목차 3개": {
+   "title": 0,
+   "sldNum": 15,
+   "extra1": 10,
+   "extra2": 11,
+   "extra3": 12,
+   "extra4": 13,
+   "extra5": 16,
+   "extra6": 17,
+   "extra7": 18,
+   "extra8": 19,
+   "extra9": 20,
+   "extra10": 21
+  },
+  "목차 2개": {
+   "title": 0,
+   "sldNum": 15,
+   "extra1": 10,
+   "extra2": 11,
+   "extra3": 12,
+   "extra4": 16,
+   "extra5": 17,
+   "extra6": 18,
+   "extra7": 19
+  },
+  "목차 1개": {
+   "title": 0,
+   "sldNum": 15,
+   "extra1": 10,
+   "extra2": 11,
+   "extra3": 16,
+   "extra4": 17
+  },
+  "구분(큰 문장)": {
+   "title": 0,
+   "subtitle": 10,
+   "extra1": 11,
+   "sldNum": 12
+  },
+  "구분 2(그림 A)": {
+   "title": 0,
+   "subtitle": 10
+  },
+  "구분 3(그림 B)": {
+   "title": 0,
+   "subtitle": 10
+  },
+  "본문(스크린샷·설명용)": {
+   "title": 0,
+   "body": 1,
+   "sldNum": 16,
+   "kicker": 12
+  },
+  "마무리": {
+   "title": 0,
+   "extra1": 10
+  }
+ },
+ "cover": {
+  "title": 0,
+  "subtitle": 1,
+  "date_org": 10,
+  "date": null
+ },
+ "agenda": {
+  "title": 0,
+  "max_items": 4,
+  "items": [
+   {
+    "title": 16,
+    "org": 10
+   },
+   {
+    "title": 18,
+    "org": 19
+   },
+   {
+    "title": 20,
+    "org": 21
+   },
+   {
+    "title": 22,
+    "org": 23
+   }
+  ]
+ },
+ "section": {
+  "title": 0,
+  "subtitle": 10
+ },
+ "content": {
+  "title": 0,
+  "body": 1,
+  "body_font": "Pretendard",
+  "title_max_chars": 27,
+  "body_area": [
+   640080,
+   1828800,
+   10911535,
+   4297680
+  ],
+  "no_go": [
+   [
+    638175,
+    723900,
+    10858500,
+    619125
+   ],
+   [
+    11049000,
+    6267450,
+    523875,
+    285750
+   ]
+  ],
+  "kicker": 12
+ },
+ "closing": {
+  "text": 0
+ },
+ "sample_strings": [
+  "맞춤형 AI 기본 교육",
+  "제목을 입력하세요",
+  "본문 내용을 입력하세요"
+ ]
+}

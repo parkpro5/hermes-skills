@@ -418,7 +418,7 @@ class PHBuilder:
             self.fill(sl, 'cover', r['subtitle'], s['subtitle'])
         if 'date_org' in r:
             self.fill(sl, 'cover', r['date_org'], s.get('date_org', f"{s.get('date', self.date)} 서울과학기술대학교"))
-        if 'date' in r:
+        if r.get('date') is not None:
             self.fill(sl, 'cover', r['date'], s.get('date', self.date))
         for k, v in (s.get('fields') or {}).items():
             if k in r:
@@ -491,6 +491,10 @@ class PHBuilder:
             if len(title) > r.get('title_max_chars', 36):
                 self.notes.append(f"제목이 길어 한 줄을 넘습니다({len(title)}자): '{title}' → 제목을 줄이세요")
             self.fill(sl, 'content', r['title'], title)
+            if r.get('kicker') is not None and s.get('kicker'):
+                self.fill(sl, 'content', r['kicker'], s['kicker'])
+            elif r.get('kicker') is not None and self.has_ph(sl, r['kicker']):
+                remove_shape([p for p in sl.placeholders if p.placeholder_format.idx == r['kicker']][0])
             body = sl.placeholders[r['body']]
             top_offset = 0
             if bl:
